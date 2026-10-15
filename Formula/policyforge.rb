@@ -3,8 +3,8 @@ class Policyforge < Formula
 
   desc "Generate cross-mapped security policies from NIST 800-53, FedRAMP and HIPAA"
   homepage "https://github.com/rdazzleman/policyforge"
-  url "https://github.com/rdazzleman/policyforge/archive/refs/tags/v1.7.0.tar.gz"
-  sha256 "769c2837e9857ca79003d8ac9c3512932176ef5705005d16c9a5a64ba0789a57"
+  url "https://github.com/rdazzleman/policyforge/archive/refs/tags/v1.8.0.tar.gz"
+  sha256 "a3c3264a9bc474255cede1aa335e740c81342695843ca3e1c2867352d7a78b60"
   license "Apache-2.0"
 
   depends_on "rust" => :build
