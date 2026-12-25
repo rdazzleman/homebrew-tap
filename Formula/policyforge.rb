@@ -3,8 +3,8 @@ class Policyforge < Formula
 
   desc "Generate cross-mapped security policies from NIST 800-53, FedRAMP and HIPAA"
   homepage "https://github.com/rdazzleman/policyforge"
-  url "https://github.com/rdazzleman/policyforge/archive/refs/tags/v1.8.0.tar.gz"
-  sha256 "a3c3264a9bc474255cede1aa335e740c81342695843ca3e1c2867352d7a78b60"
+  url "https://github.com/rdazzleman/policyforge/archive/refs/tags/v1.9.1.tar.gz"
+  sha256 "b58f44620aa9f5d42882bbfa47bf8a6220f26bf71ea7abbc940b2bad71a21691"
   license "Apache-2.0"
 
   depends_on "rust" => :build
@@ -158,8 +158,8 @@ class Policyforge < Formula
   end
 
   resource "soupsieve" do
-    url "https://files.pythonhosted.org/packages/69/99/a6ca3beb3ccacb41fb3321d8a60e5566f9e6467601ef8eba6a17e1b89778/soupsieve-2.9.2.tar.gz"
-    sha256 "4a55d8cf158a9c2e587fa4922f1bbb91d68ac829e2d6f25403a85747c71daf74"
+    url "https://files.pythonhosted.org/packages/1f/52/ee5646b65d98a252e807ccc37725363942372a4113072e0bce7ed22f8b84/soupsieve-4.1.1.tar.gz"
+    sha256 "b296bd2d2f65b1a78149f3d7bf6736a147d2c9e2dfbde0e4404639d748a02e03"
   end
 
   resource "truststore" do
